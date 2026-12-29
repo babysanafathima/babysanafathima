@@ -1,23 +1,27 @@
 
 <!-- ========================================= -->
-<!-- BABY SANA FATHIMA - GITHUB PROFILE README -->
+<!-- BABY SANA FATHIMA | GITHUB PROFILE README -->
 <!-- ========================================= -->
 
 <div align="center">
 
-# Baby Sana Fathima
+# BABY SANA FATHIMA
 
 ### Aspiring Full Stack Developer
 
-Building practical web applications with a focus on clean interfaces, functionality, and continuous learning.
+Building practical web applications with modern technologies.
+Exploring backend development and AI-powered solutions.
 
 <br/>
 
 <a href="https://baby-sana-fathima.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-c5a779?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0969DA?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
 <a href="https://github.com/babysanafathima">
-  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://linkedin.com/in/babysanafathima">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <br/><br/>
@@ -28,21 +32,23 @@ Building practical web applications with a focus on clean interfaces, functional
 
 ## About Me
 
-I'm a Computer Science graduate pursuing my journey as a Full Stack Developer, with an interest in building useful, user-focused web applications.
+I'm a Computer Science graduate pursuing my journey as a Full Stack Developer, with a passion for building practical and user-focused web applications.
 
-My development journey began with frontend technologies, where I've worked on projects involving responsive interfaces, application functionality, and state management. I'm now expanding my knowledge into backend development, Python, TypeScript, and AI integration.
+My development experience started with frontend technologies, where I've worked on React applications, interactive interfaces, and application state management.
+
+I'm currently expanding my knowledge into backend development, Python, TypeScript, and AI integration through continuous learning and hands-on practice.
 
 - B.Sc. Computer Science graduate.
-- Currently undertaking Python Full Stack Development with AI training.
-- Interested in developing practical, real-world applications.
-- Exploring the intersection of web development and AI.
-- Focused on improving problem-solving and software development skills.
+- Python Full Stack Development with AI training at Techolas Technologies.
+- Experience building frontend applications using React and JavaScript.
+- Interested in AI-powered applications, UI/UX, and practical software solutions.
+- Focused on strengthening problem-solving and full stack development skills.
 
 ---
 
 ## Tech Stack
 
-**Frontend Development**
+### Frontend Development
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
@@ -51,35 +57,34 @@ My development journey began with frontend technologies, where I've worked on pr
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
 </p>
 
-**Currently Exploring**
+### Tools & Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+</p>
+
+### Currently Learning
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Backend%20Development-444444?style=for-the-badge&logo=serverless&logoColor=white" alt="Backend Development"/>
   <img src="https://img.shields.io/badge/AI%20Integration-412991?style=for-the-badge&logo=openai&logoColor=white" alt="AI Integration"/>
-</p>
-
-**Tools & Development Environment**
-
-<p>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-  <img src="https://img.shields.io/badge/JSON%20Server-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON Server"/>
-  <img src="https://img.shields.io/badge/Local%20Storage-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Local Storage"/>
 </p>
 
 ---
 
 ## Currently Learning
 
-I'm continuously expanding my development skills and working towards becoming a well-rounded Full Stack Developer.
+I'm working towards becoming a well-rounded Full Stack Developer by strengthening my existing frontend knowledge and exploring new technologies.
 
-| Area | Focus |
-|---|---|
-| TypeScript | Types, interfaces, functions and application structure |
-| Python | Programming fundamentals and backend development |
-| Backend Development | Server-side logic, APIs and database integration |
-| AI Integration | Exploring AI-powered application development |
+- **TypeScript:** Data types, interfaces, functions, and type-safe application development.
+- **Python:** Programming fundamentals and backend development.
+- **Backend Development:** Server-side logic, APIs, and database integration.
+- **AI Integration:** Exploring ways to incorporate AI capabilities into web applications.
 
 ---
 
@@ -88,80 +93,83 @@ I'm continuously expanding my development skills and working towards becoming a 
 ### 01. MARELON
 **Luxury Fashion E-commerce Application**
 
-A React-based fashion e-commerce project focused on minimalist design and shopping functionality.
+A React-based e-commerce application featuring a minimalist luxury fashion interface and essential shopping functionality.
 
+**Key Features**
 - Product collections and product details.
-- Shopping cart and wishlist.
+- Shopping cart and wishlist management.
 - Authentication and protected routes.
 - Checkout and order management.
+- Saved delivery addresses.
 
-**Tech:** React, Vite, JavaScript, CSS
+**Technologies:** React · JavaScript · Vite · CSS
 
-[View Repository](https://github.com/babysanafathima/marelon)
+[GitHub Repository](https://github.com/babysanafathima/marelon)
 
 ---
 
 ### 02. WebCanvas Studio
-**React-Based Web Application**
+**React Application**
 
-A project focused on building interactive application functionality using React state management patterns.
+A frontend project focused on component-based development and managing application state using React.
 
-- Component-based application architecture.
-- Context API for shared state.
-- useReducer for state management.
+**Key Features**
+- Component-based architecture.
+- Shared state management using Context API.
+- State management using useReducer.
 
-**Tech:** React, JavaScript, Vite, Context API
+**Technologies:** React · JavaScript · Vite · Context API
 
-[View Repository](https://github.com/babysanafathima/webcanvas-studio)
+[GitHub Repository](https://github.com/babysanafathima/webcanvas-studio)
 
 ---
 
 ### 03. BookVault
 **Personal Book Management Application**
 
-A book management application with features for organizing and tracking reading activities.
+A web application designed to organize books and track personal reading activities.
 
+**Key Features**
 - User authentication.
 - Book management with CRUD operations.
 - Category and reading-status filters.
-- Favorites and dashboard statistics.
+- Favorites management.
+- Dashboard statistics.
 
-**Tech:** HTML, CSS, JavaScript, JSON Server, Local Storage
+**Technologies:** HTML · CSS · JavaScript · JSON Server · Local Storage
 
-[View Repository](https://github.com/babysanafathima/BookVault)
+[GitHub Repository](https://github.com/babysanafathima/BookVault)
 
 ---
 
 ### 04. SANA.DEV Journal
-**Personal Developer Blog**
+**Personal Developer Journal**
 
-A personal development journal built to document programming concepts, learning experiences, and development insights.
+A personal development journal built with React to organize programming-related content and document learning experiences.
 
+**Key Features**
 - Topic-based content organization.
+- Categories for development-related topics.
 - Minimal editorial-style interface.
-- Responsive React application.
+- React-based application structure.
 
-**Tech:** React, Vite, JavaScript, CSS
+**Technologies:** React · JavaScript · Vite · CSS
 
 [Live Website](https://sana-dev-journal.vercel.app) · [GitHub Repository](https://github.com/babysanafathima/sana-dev-journal)
 
 ---
 
-## GitHub Statistics
+## GitHub Analytics
 
 <div align="center">
 
 <a href="https://github.com/babysanafathima">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=babysanafathima&show_icons=true&theme=transparent&hide_border=true&title_color=c5a779&icon_color=c5a779&text_color=999999&rank_icon=github" alt="GitHub Statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=babysanafathima&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 </a>
 
 <a href="https://github.com/babysanafathima">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=babysanafathima&layout=compact&theme=transparent&hide_border=true&title_color=c5a779&text_color=999999" alt="Most Used Languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=babysanafathima&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Most Used Languages"/>
 </a>
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=babysanafathima&theme=transparent&hide_border=true&ring=c5a779&fire=c5a779&currStreakLabel=c5a779" alt="GitHub Contribution Streak"/>
 
 </div>
 
@@ -171,23 +179,22 @@ A personal development journal built to document programming concepts, learning 
 
 <div align="center">
 
-I'm always interested in learning, building, and connecting with fellow developers.
+I'm always interested in connecting with developers, learning new technologies, and exploring opportunities to build meaningful projects.
+
+<br/>
 
 <a href="https://github.com/babysanafathima">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+<a href="https://linkedin.com/in/babysanafathima">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 <a href="https://baby-sana-fathima.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-c5a779?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
 
 <br/><br/>
 
-</div>
-
----
-
-<div align="center">
-
-*Learning continuously. Building thoughtfully. Growing through code.*
+**Learning continuously. Building consistently. Growing through code.**
 
 </div>
