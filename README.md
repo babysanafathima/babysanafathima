@@ -33,7 +33,7 @@ Tools
 
 "Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 "GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-"VS Code" (https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+"VS Code" (https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 "Vite" (https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
 Currently Learning
@@ -48,9 +48,9 @@ Featured Projects
 
 "MARELON" (https://github.com/babysanafathima/marelon)
 
-Luxury fashion e-commerce application
+Luxury Fashion E-commerce Application
 
-A React e-commerce project featuring a minimalist luxury fashion interface.
+A React-based e-commerce project featuring a minimalist luxury fashion interface.
 
 - Product collections and product details.
 - Cart and wishlist management.
@@ -61,18 +61,18 @@ A React e-commerce project featuring a minimalist luxury fashion interface.
 
 "WebCanvas Studio" (https://github.com/babysanafathima/webcanvas-studio)
 
-React application
+React Application
 
 A frontend project exploring component-based development and structured state management.
 
-- Shared state with Context API.
-- State updates with useReducer.
+- Context API for shared state.
+- useReducer for state updates.
 
 "React" "JavaScript" "Vite" "Context API"
 
 "BookVault" (https://github.com/babysanafathima/BookVault)
 
-Personal book management application
+Personal Book Management Application
 
 An application for organizing books and tracking reading activity.
 
@@ -84,7 +84,7 @@ An application for organizing books and tracking reading activity.
 
 "SANA.DEV Journal" (https://github.com/babysanafathima/sana-dev-journal)
 
-Personal developer journal
+Personal Developer Journal
 
 A React-based journal for organizing development topics and documenting learning experiences.
 
@@ -94,14 +94,13 @@ A React-based journal for organizing development topics and documenting learning
 
 "React" "JavaScript" "Vite" "CSS"
 
-"View Live Website" (https://sana-dev-journal.vercel.app)
+"View Live Website" (https://sana-dev-journal.vercel.app/)
 
 GitHub Analytics
 
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=babysanafathima&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=babysanafathima&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Most used languages"></div>Connect With Me
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=babysanafathima&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=babysanafathima&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Most Used Languages" /></div>Connect With Me
 
 <div align="center">""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" (https://linkedin.com/in/babysanafathima)
-
 ""Portfolio" (https://img.shields.io/badge/Portfolio-Visit-0969DA?style=for-the-badge&logo=vercel&logoColor=white)" (https://baby-sana-fathima.vercel.app/)
 
 Learning continuously. Building thoughtfully. Growing through code.
