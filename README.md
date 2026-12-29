@@ -1,12 +1,12 @@
 Hi, I'm Baby Sana Fathima 👋
 
-Junior Frontend Developer | React.js · JavaScript · TypeScript
+Junior Frontend Developer | React.js | JavaScript
 
-I'm a Computer Science graduate passionate about building clean, responsive, and user-friendly web experiences. I enjoy turning ideas into practical applications and continuously improving my development skills through hands-on projects.
+I'm a Computer Science graduate who enjoys building clean, responsive, and user-friendly web applications. I learn by creating practical projects and continuously improving my development skills.
 
 - 🌱 Currently learning TypeScript and Python with AI
-- 💻 Interested in Frontend Development, React, and Web Applications
-- 🛠️ Building projects and strengthening my problem-solving skills
+- 💻 Interested in Frontend Development, React, and modern web applications
+- 🛠️ Building projects to strengthen my development and problem-solving skills
 - 🌐 Portfolio: "Visit my portfolio" (https://baby-sana-fathima.vercel.app/)
 
 ---
@@ -34,7 +34,7 @@ Tech: React · Vite · JavaScript · CSS
 
 📝 "SANA.DEV Journal" (https://github.com/babysanafathima/sana-dev-journal)
 
-A personal developer journal sharing learning notes and reflections on frontend development and career growth.
+A personal developer journal for sharing learning notes and reflections on frontend development and career growth.
 
 Tech: React · Vite · JavaScript · CSS
 
@@ -54,7 +54,7 @@ Tech: HTML · CSS · JavaScript · JSON Server · Local Storage
 
 📊 GitHub Statistics
 
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=babysanafathima&show_icons=true&theme=tokyonight&hide_border=true)
+"Sana's GitHub stats" (https://github-readme-stats.vercel.app/api?username=babysanafathima&show_icons=true&theme=tokyonight&hide_border=true)
 
 "Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=babysanafathima&layout=compact&theme=tokyonight&hide_border=true)
 
