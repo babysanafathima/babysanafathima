@@ -101,15 +101,17 @@ A React-based journal for organizing development topics and documenting learning
 
 [View Live Website](https://sana-dev-journal.vercel.app/)
 
+
 ## GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=babysanafathima&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=babysanafathima&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=babysanafathima&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Most Used Languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=babysanafathima&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Most Used Languages" />
 
 </div>
+
 
 ## Connect With Me
 
